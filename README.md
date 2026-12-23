@@ -1,6 +1,6 @@
 cs @ Wilfrid Laurier University
 
-SWE @ Stryde Health
+SWE @ Stryde Health - Clinical Platforms 
 
 I like building fast, useful products and turning ideas into working mvps
 
