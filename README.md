@@ -1,8 +1,6 @@
 cs @ Wilfrid Laurier University
 
-Software Engineering & Architecture @ Intact · Systems Integration, Platform Engineering & DevOps
-
-Research Engineer @ WLU · Agentic AI & LLM Systems under Dr. Fatahi
+SWE @ Stryde Health
 
 I like building fast, useful products and turning ideas into working mvps
 
